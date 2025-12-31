@@ -1,0 +1,101 @@
+
+.display-text{
+  width: 1000px;
+  text-align: center;
+  margin: auto;
+  padding: 245px 0 100px 0;
+}
+.display-text .title{margin-bottom:35px;}
+.display-text p{
+  font-weight: 500;
+  font-size: 20px;
+}
+.display-text input[type="search"]{
+  width: 350px;
+  padding: 10px;
+  margin-top: 50px;
+  box-sizing: border-box;
+  border-radius: 3px;
+  border: 1px solid #222;
+  outline: none;
+  text-indent: 10px;
+}
+.display-text button {
+  width: 100px;
+  padding: 8px;
+  border-radius: 3px;
+  text-align: center;
+  border: 1px solid #222;
+}
+/* 전시________________________________________ */
+.display-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, auto);
+  gap: 20px;
+  width: 1400px;
+  margin: 0px auto;
+}
+.display-card {
+/*   border: 1px solid #000; */
+  width: 330px;
+  height: 100%;
+  text-align: center;
+  transition: 0.35s;
+  padding: 10px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.display-card img{
+  width:300px;
+  height: 350px;
+  border-radius: 10px;
+
+}
+.display h3 {
+  padding: 0 10px;
+  font-weight: 800;
+  font-size: 19px;
+  }
+.display-card p:nth-of-type(1){font-weight: 500;}
+.display-card p:nth-of-type(2){
+  font-weight: 300;
+  color: #666;}
+.display-card:hover{box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);}
+.display-card:hover h3{color:#825B3F;}
+
+/* 버튼___________________________________ */
+
+.display-button{
+  width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  margin-bottom: 150px;
+  margin-top: 50px;
+  font-size: 22px;
+  }
+.display-number > span:nth-of-type(1){font-weight:800;}
+.display-number a:hover{font-weight:800;}
+.display-next:hover{font-weight: 800;}
+
+/* 버튼2___________________________________ */
+
+.display-button2{
+  width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  margin-bottom: 150px;
+  margin-top: 50px;
+  font-size: 22px;
+  }
+
+.display-number2 > span:nth-of-type(2){font-weight:800;}
+.display-number2 a:hover{font-weight:800;}
+.display-next2:hover{font-weight: 800;}

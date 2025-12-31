@@ -1,0 +1,101 @@
+
+.news-text{
+  width: 1000px;
+  text-align: center;
+  margin: auto;
+  padding: 245px 0 100px 0;
+}
+.news-text .title{margin-bottom:35px;}
+.news-text p{
+  font-weight: 500;
+  font-size: 20px;
+}
+.news-text input[type="search"]{
+  width: 350px;
+  padding: 10px;
+  margin-top: 50px;
+  box-sizing: border-box;
+  border-radius: 3px;
+  border: 1px solid #222;
+  outline: none;
+  text-indent: 10px;
+}
+.news-text button {
+  width: 100px;
+  padding: 8px;
+  border-radius: 3px;
+  text-align: center;
+  border: 1px solid #222;
+}
+
+/* 뉴스_________________________________ */
+
+.news-box{
+  width: 1400px;
+  margin: auto;
+  margin-bottom: 100px;
+}
+.news-header{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 80px;
+  border-top: 2px solid #222;
+  border-bottom: 1px solid #222;
+  font-weight: bold;
+}
+.news-content li{
+  display: flex;
+  height: 60px;
+  align-items: center;
+  border-bottom: 1px solid #666;
+}
+.news-num{
+  display: inline-block;
+  width: 200px;
+  text-align: center;
+}
+.news-txt{
+  width: 1050px;
+}
+.news-content li:hover{
+  font-weight: bold;
+}
+/* 버튼 */
+.news-button{
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: center;
+  column-gap: 20px;
+  color: #666;
+}
+.news-button a:nth-of-type(3){
+  color: #222;
+  font-weight: bold;
+  border-bottom: 2px solid #222;
+}
+.news-button a:hover{
+  color: #222;
+  font-weight: bold;
+}
+
+/* 버튼2 */
+.news-button2{
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: center;
+  column-gap: 20px;
+  color: #666;
+}
+.news-button2 a:nth-of-type(4){
+  color: #222;
+  font-weight: bold;
+  border-bottom: 2px solid #222;
+}
+.news-button2 a:hover{
+  color: #222;
+  font-weight: bold;
+}

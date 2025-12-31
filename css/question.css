@@ -1,0 +1,86 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+/* 제목 */
+.ques-text{
+  width: 1000px;
+  text-align: center;
+  margin: auto;
+  padding: 245px 0 100px 0;
+}
+.ques-text .title{margin-bottom:35px;}
+.ques-text p{
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* 본문__________________________________ */
+/* 버튼 */
+.ques{
+  width: 1400px;
+  margin: auto;
+}
+.ques-btn ul{
+  display: flex;
+  justify-content: center;
+}
+.ques-btn li{
+  font-size: 20px;
+  font-weight: bold;
+  width: 150px;
+  height: 150px;
+  color: #825B3F;
+  border-top: 2px solid #825B3F;
+  border-left: 2px solid #825B3F;
+  border-bottom: 2px solid #825B3F;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.ques-btn li:last-child{border-right: 2px solid #825B3F;}
+.ques-btn li:hover,
+.ques-btn li.active{
+  background-color: #825B3F;
+  color: #fff;
+}
+
+/* QnA */
+
+.ques-box{
+  width: 1000px;
+  margin: auto;
+  margin: 100px auto;
+  border-bottom: 1px solid #825B3F;
+}
+.ques-title{
+  background-color: #F5F4EE;
+  padding: 20px;
+  font-weight: bold;
+  border: 1px solid #825B3F;
+  border-bottom: none;
+  cursor: pointer;
+}
+.ques-content{
+  padding: 20px;
+  border-left: 1px solid #825B3F;
+  border-right: 1px solid #825B3F;
+  word-break: keep-all;
+}
+
+.ques-title:after{
+  content: '\f0d7';
+  font-family: "Font Awesome 6 Free";
+  font-size: 30px;
+  float: right;
+}
+.ques-title.active:after{transform: rotate(180deg);}
+.ques-title.active{
+  background-color: #825B3F;
+  color: #fff;
+}
+
+
+.ques-content{display: none;}
+.ques-content.active{display: block;}
+.ques-box > div{display:none;}
+.ques-box > div.active{display: block;}

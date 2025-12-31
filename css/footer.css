@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+footer{
+  width: 100%;
+  background-color: #EDEDED;
+  padding: 20px;  
+  font-size: 14px;
+  font-weight: 700;
+}
+.logo3 img{height: 50px;}
+.footer-logo img{height: 40px;}
+.copyright{
+  width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer1 {height: 180px;}
+.footer1 a{
+  display: flex;
+  position: relative;
+  padding: 10px 0;
+  width: 140px;
+  border-bottom: 2px solid #000;
+}
+.footer1 a:after{
+  content: 'chevron_right';
+  font-family: 'Material Symbols Outlined';
+  position: absolute;
+  top: 5px;
+  padding: 5px 0;
+  right: -5px;
+  font-size: 21px;
+  transition: 0.35s;
+}
+.footer1 a:hover:after{transform: translateX(10px);}
+
+.footer2, .footer3, .footer-right{height: 160px;}
+.footer3 p{margin-bottom: 15px;}
+.footer3 a{
+  display: flex;
+  font-weight: 400;
+}
+
+address p, address p em{
+  font-style: normal;
+  text-align: right;}
+.footer-logo a img{transition: 0.35s;}
+
+.footer-logo a:hover img{transform: translateY(-10px);}

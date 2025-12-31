@@ -1,0 +1,54 @@
+
+
+.ani.y_Bottom{
+  opacity: 0;
+  transform: translateY(40px);
+}
+.ani.y_Bottom.moving{
+  opacity: 1;
+  transform:translateY(0px);
+  transition: 1s;
+}
+
+/* x축이동 */
+/* left */
+.ani.x_Left{
+  opacity: 0;
+	transform: translateX(-40px);
+}
+.ani.x_Left.moving{
+  opacity: 1;
+	transform: translateX(0);
+  transition: 1s;
+}
+
+/* right */
+.ani.x_Right{
+  opacity: 0;
+	transform: translateX(40px);
+}
+.ani.x_Right.moving{
+  opacity: 1;
+	transform: translateX(0);
+  transition: 1s;
+}
+
+/* img scale */
+.ani.scale_Img img{
+  opacity: 0;
+  transform: scale(1.2);
+}
+.ani.scale_Img.moving img {
+  opacity: 1;
+  transform: scale(1);
+  transition: 1s ease-in-out;
+}
+
+.ani.delay01.y_Bottom.moving {transition-delay: .1s;}
+.ani.delay02.y_Bottom.moving {transition-delay: .2s;}
+.ani.delay03.y_Bottom.moving {transition-delay: .3s;}
+.ani.delay04.y_Bottom.moving {transition-delay: .4s;}
+.ani.delay05.y_Bottom.moving {transition-delay: .5s;}
+.ani.delay06.y_Bottom.moving {transition-delay: .6s;}
+.ani.delay07.y_Bottom.moving {transition-delay: .7s;}
+.ani.delay08.y_Bottom.moving {transition-delay: .8s;}

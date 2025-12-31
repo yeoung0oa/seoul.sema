@@ -1,0 +1,309 @@
+/* 메인_____________________________________________ */
+/* 마우스 */
+.mouse-scroll{
+  height: 100vh;
+  background-color: #333; 
+  position: relative;
+}
+.mouse{
+  position: absolute;
+  left: 50%;
+  bottom: 100px;
+  transform: translateX(-50%);
+  z-index: 100;
+}
+.mouse .mouse-wheele{ 
+  border: 2px solid #fff;
+  width: 32px;
+	height: 45px;
+  border-radius: 30px;
+  margin: auto;
+  position: absolute;
+}
+.mouse .mouse-wheele:before{ 
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 4px;
+  height: 10px;
+  background-color: #fff;
+  border-radius: 5px;
+  animation: mouse-wheele-ani 1.2s linear infinite;
+}
+@keyframes mouse-wheele-ani{
+  0%,100% {transform: translate(-50%, 0);}
+	50% {transform: translate(-50%, -10px);}
+}
+
+/* 메인 비주얼 */
+#main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.change-img ul li{
+  position: absolute;
+  top:0;
+  left:0;
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0;
+  transform: scale(1.1);
+  transition: 1.5s;
+}
+.change-img ul li.img-visible{
+  opacity: 1;
+  transform: scale(1);
+  z-index: 10;
+}
+.change-img ul li:before{
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+}
+
+.change-img ul li:nth-child(1){background-image: url(../Image/visual1.jpg);}
+.change-img ul li:nth-child(2){background-image: url(../Image/visual2.jpg);}
+.change-img ul li:nth-child(3){background-image: url(../Image/visual3.jpg);}
+.change-img ul li:nth-child(4){background-image: url(../Image/visual4.jpg);}
+.change-img ul li:nth-child(5){background-image: url(../Image/visual5.jpg);}
+
+/* 텍스트 */
+
+.des{
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  color: #fff;
+  text-align: center;
+  transition: 1.5s;
+  transition-delay: 1s;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 30px;
+}
+.des.text-visible{
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.des h3{
+  font-family: 'GMarketSans', sans-serif;
+  font-weight: bold;
+  font-size: 38px;
+}
+.des h4{
+  font-family: 'GMarketSans', sans-serif;
+  font-weight: 100;
+  font-size: 34px;
+  padding-bottom: 10px;
+}
+.des h5{
+  font-weight: 300;
+  padding-bottom: 40px;
+}
+.des p{
+  width: 550px;
+  font-size: 16px;
+  margin-bottom: 50px;
+  font-weight: 300;
+  word-break: keep-all;
+}
+.des p:nth-of-type(2){
+  text-align: center;
+  line-height: 35px;
+  margin: 20px auto;
+  width: 150px;
+  height:40px;
+  text-transform: capitalize;
+  border: 2px solid #fff;
+  border-radius: 20px;
+  transition: 0.35s;
+}
+.des p:nth-of-type(2):hover{
+  background:#fff;
+  box-shadow: 0 0 7px rgba(0, 0, 0, 0.7);
+  color: #222;
+  font-weight: 400;
+}
+
+/* 좌우버튼 */
+.side_btn .fa-solid{
+  font-size: 80px;
+  color: #fff;
+}
+.side_btn .left-btn,
+.side_btn .right-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 200;
+  opacity: 0.5;
+}
+.side_btn .left-btn{left: 30px;}
+.side_btn .right-btn{right: 30px;}
+.side_btn .left-btn:hover,
+.side_btn .right-btn:hover{opacity: 1;}
+
+/* 공통제목________________________________________________ */
+
+.program-text{
+  text-align: center;
+  margin-bottom: 100px;
+}
+.program-text .title{margin-bottom:35px;}
+.program-text p{
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* 섹션1__________________________________________________ */
+
+.program{
+  width:1400px;
+  margin: auto;
+  margin-top: 150px;
+}
+.program-banner{
+  width: 1400px;
+  height: 520px;
+  overflow: hidden;
+}
+.program-img{
+  display: flex;
+  position: relative;}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.card img{
+  width: 350px;
+  height: 400px;
+}
+.card p:nth-of-type(1){
+  font-weight: 500;
+  font-size:14px;
+}
+.card p:nth-of-type(2){
+  font-weight: 800;
+  font-size: 16px;}
+.card p:nth-of-type(3){
+  font-weight: 500;
+  color:#666;
+  font-size: 16px;
+}
+
+/* 버튼 */
+
+.arrow{
+  text-align: right;
+  margin-bottom: 20px;
+}
+.arrow .fa-solid{
+  width: 30px;
+  font-size: 30px;
+  color: #825B3F;
+}
+
+.program-btn a{
+  display: block;
+  border: 2px solid #222;
+  text-align: center;
+  line-height: 35px;
+  border-radius: 20px;
+  width: 180px;
+  height: 40px;
+  margin: 80px auto 0;
+  transition: 0.35s;
+}
+.program-btn a:hover{
+  background-color:#825B3F;
+  color: #fff;
+  border: 2px solid #825B3F;
+}
+
+/* 섹션2_____________________________________________ */
+
+#s2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 150px auto;
+  text-align: center;
+}
+.tab-menu{
+  width: 1200px;
+  margin:auto;
+  background-color: #F5F4EE;
+  padding-top: 20px;
+  border-radius: 20px 20px 0 0;
+  border-bottom: 1px solid #878787;
+  display: flex;
+  justify-content: space-between;
+}
+.tab{
+  display: flex;
+  padding-left: 30px;
+}
+.tab li{
+  width: 160px;
+  font-size: 25px;
+  font-weight:900;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  padding-bottom: 10px;
+  /* border: 1px solid #000; */
+  cursor: pointer;
+  transition: 0.35s;
+}
+.tab-menu .fa-solid {
+  font-size:30px;
+  margin-right: 50px;
+  color: #825B3F;
+  transition: 0.35s;}
+.tab li:last-child{
+  width: 100px;
+  margin-left:auto;
+  border-bottom:none;}
+.tab li:hover,
+.tab li.active{
+  border-bottom: 4px solid #825B3F;
+  color: #825B3F;
+}
+.tab-menu .fa-solid:hover {
+  border-bottom: none;
+  transform: translateX(5px);}
+
+/* 탭 컨텐츠 */
+
+.tab-contents{
+  background-color: #F5F4EE;
+  padding: 30px 60px;
+  border-radius: 0 0 20px 20px;
+  box-sizing: border-box;
+}
+.tab-contents p{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #878787;
+}
+.tab-contents p em{font-style: normal;}
+.tab-contents p b{font-weight: 400;}
+.tab-contents div{display: none;}
+.tab-contents div.active{display: block;}

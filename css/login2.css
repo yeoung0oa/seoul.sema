@@ -1,0 +1,202 @@
+/* 타이틀 */
+
+.member{
+  width: 1400px;
+  text-align: center;
+  margin: auto;
+  padding: 245px 0 100px 0;
+}
+.member .title{margin-bottom:35px;}
+
+/* 목록 */
+
+.member-text{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.member-text .fa-solid:not(.fa-chevron-right){
+  font-size: 35px;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  background-color: #aaa;
+  border-radius: 50%;
+  color: #fff;
+  margin: 0 20px;
+}
+.member-text .fa-solid.fa-chevron-right{
+  font-size: 35px;
+  color: #666;
+  margin: 0 20px;
+}
+.member-text p{
+  font-size: 22px;
+  color: #aaa;
+}
+.member-text .fa-solid.fa-newspaper{background-color: #825B3F;}
+.member-text .information-text{
+  color: #825B3F;
+  font-weight: 600;
+  border-bottom: 3px solid #825B3F;
+}
+
+/* 정보입력 -  공통*/
+.info{
+  width: 1200px;
+  height: 100%;
+  background-color: #F5F4EE;
+  margin: auto;
+  margin-bottom: 100px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.info-group {margin: 25px 0;}
+.info-prev {
+  display: block;
+  font-weight: 600;
+  width: 150px;
+  line-height: 35px;
+}
+
+/* 정보입력 - 아이디 */
+
+.info-id{
+  width: 1000px;
+  margin: 40px auto;
+  padding: 70px 0;
+}
+.info-id h3{
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.info-id .desc{
+  font-size: 16px;
+  font-weight: 500;
+  color: crimson;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #686868;
+}
+.info-group {
+  margin-bottom: 10px;
+  display: flex;
+}
+.input-row{
+  display: flex;
+  gap: 10px;
+}
+.input-row button {
+  width: 150px;
+  background-color: #222;
+  font-size: 16px;
+  color: #fff;
+  border-radius: 3px;
+  cursor: pointer;
+}
+input[type="text"],
+input[type="password"]{
+  width: 500px;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #222;
+  border-radius: 3px;
+  font-size: 14px;
+}
+.rule-box{
+  border: 1px solid #222;
+  background-color: #fff;
+  color: #666;
+  margin-left: 150px;
+  padding: 30px 10px;
+  font-size: 16px;
+}
+
+/* 정보입력 - 개인정보 */
+
+.info-personal{
+  width: 1000px;
+  margin: 40px auto;
+  padding-bottom: 70px;
+}
+.info-personal h3{
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.info-personal .desc{
+  font-size: 16px;
+  font-weight: 500;
+  color: crimson;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #686868;
+}
+input[type="date"]{
+  font-family: 'Noto Sans KR', sans-serif;
+  width: 500px;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #222;
+  border-radius: 3px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.info-text{
+  color: #666;
+  margin-left: 150px;
+  font-size: 16px;
+}
+.contact-row select{
+  width: 150px;
+  height: 40px;
+  border: 1px solid #222;
+  border-radius: 3px;
+  font-size: 14px;
+}
+.contact-row input[type="text"]{width: 150px;}
+.contact-row button{
+  width: 150px;
+  height: 40px;
+  background-color: #222;
+  font-size: 16px;
+  color: #fff;
+  border-radius: 3px;
+  padding-bottom: 2px;
+  cursor: pointer;
+}
+.checkbox-row{
+  margin-left: 150px;
+}
+
+/* 버튼 */
+
+.btn-info{
+  display: block;
+  text-align: center;
+  margin-top: 50px;
+}
+.btn-info a{
+  display: inline-block;
+  width: 250px;
+  height: 50px;
+  line-height: 50px;
+  margin: 0 5px;
+}
+.btn-info a:first-child{
+  background-color: #825B3F;
+  color:#fff;
+  border-radius: 3px;
+  transition:0.35s;
+}
+.btn-info a:first-child:hover{background-color: #573720;}
+.btn-info a:last-child{
+  border: 2px solid #777;
+  border-radius: 3px;
+  background-color: #fff;
+  transition:0.35s;
+}
+.btn-info a:last-child:hover{
+  background-color: #777;
+  color: #fff;
+}

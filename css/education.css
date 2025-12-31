@@ -1,0 +1,108 @@
+
+.edu-text{
+  width: 1000px;
+  text-align: center;
+  margin: auto;
+  padding: 245px 0 100px 0;
+}
+.edu-text .title{margin-bottom:35px;}
+.edu-text p{
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* 교육______________________________________________ */
+
+.education{margin-bottom:100px;}
+.edu-container{
+  width: 1400px;
+  height: 100%;
+  margin-bottom: 100px;
+  margin: auto;
+}
+.edu-header{
+  width: 100%;
+  height: 100px; 
+  position: relative;
+  margin-bottom: 100px;
+}
+.edu-tab{
+  position: relative;
+  border-bottom: 1px solid #666;
+  display: flex;
+  justify-content: center;}
+.edu-tab li{
+  position: relative;
+  width: 150px;
+  height: 100px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 100px;
+  z-index:100;
+  cursor: pointer;
+}
+.edu-tab li.active{color:#825B3F;}
+.tab-line{
+  width: 150px;
+  height: 5px;
+  border-radius: 10px;
+  background-color:#825B3F;
+  position: absolute;
+  bottom: -3px;
+  left: 4px;
+  z-index: 1;
+}
+
+/* 교육 콘텐츠 ________________________________________ */
+
+.edu-1{
+  width: 1300px;
+  height: 360px;
+  display:flex;
+  column-gap: 40px;
+  margin: 50px 0;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  border-radius: 20px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.edu-1 img{
+  width: 600px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.edu-2{
+  margin-top: 15px;
+  width: 550px;
+}
+.edu-2 h3{
+  font-size: 20px;
+  font-weight: 800;
+}
+.edu-2 span{
+  display: inline-block;
+  font-size: 16px;
+  text-align: center;
+  padding: 3px 5px;
+  background-color: #222;
+  color: #fff;
+  border-radius: 3px;
+  margin: 10px 0;
+}
+.edu-2 span:nth-of-type(3){background-color: crimson;}
+.edu-2 p{
+  width: 550px;
+  color: #666;
+  font-size: 16px;
+  word-break: keep-all;
+}
+.edu-1 i{font-size: 60px;}
+
+.edu-1 i:hover{color: #825B3F;}
+.edu-contents > div{display:none;}
+.edu-contents > div.active{display: block;}

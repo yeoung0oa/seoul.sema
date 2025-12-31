@@ -1,0 +1,102 @@
+
+
+header{
+  width:100%;
+  background-color: #fff;
+  border-bottom: 1px solid #c2c2c2;
+  position: fixed;
+  z-index: 1000;
+}
+#header-inner{
+  width:1400px;
+  margin: auto;
+}
+
+/* Util Menu_____________________________________ */
+
+.util-menu{
+  height: 30px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap:10px;
+  transition: 0.5s;
+}
+.util-menu a{
+  font-size: 12px;
+  border-left: 1px solid #C2C2C2;
+  padding-left: 10px;
+}
+.util-menu a:first-child{border-left: none;}
+
+/* Header________________________________________ */
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img{height: 65px;}
+ul.gnb1{display: flex;}
+.gnb1>.header{
+  position: relative;
+  padding: 10px 0;
+/* border: 1px solid #000; */}
+.gnb1>.header>a{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  line-height: 65px;
+  width: 150px;
+  height: 65px;
+  font-size: 20px;
+  font-weight: 700;
+  overflow: hidden;
+}
+
+.header>a:before{
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background-color: #825B3F;
+  transition: 0.3s;
+}
+.header:hover.header>a:before{width: 70%;}
+.header:hover.header>a{color:#825B3F;}
+
+/* Sub____________________________________________ */
+.sub{
+  display: none;
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+}
+.sub li{
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sub li a{
+  color: #666;
+  font-size: 18px;
+  font-weight: 400;
+}
+.sub li:hover a{
+  color: #222;
+  font-weight: 600;}
+
+/* jQuery_________________________________________ */
+
+header.active .util-menu{
+  display: none;
+  height: 0;
+  overflow: hidden;
+}
+
